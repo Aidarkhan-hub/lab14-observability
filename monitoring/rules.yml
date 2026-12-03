@@ -20,7 +20,7 @@ groups:
           severity: page
         annotations:
           summary: "lab14-app: a target is down, or there are no targets at all"
-          runbook_url: "https://github.com/ВАШ_НИК/lab14-observability/blob/main/runbooks/app-down.md"
+          runbook_url: "https://github.com/Aidarkhan-hub/lab14-observability/blob/main/runbooks/app-down.md"
 
       - alert: HighErrorRate
         expr: job:http_errors:ratio_rate1m > 0.02 and job:http_requests:rate1m > 0.5
@@ -29,7 +29,7 @@ groups:
           severity: page
         annotations:
           summary: "5xx ratio is {{ $value | humanizePercentage }} (> 2%)"
-          runbook_url: "https://github.com/ВАШ_НИК/lab14-observability/blob/main/runbooks/high-error-rate.md"
+          runbook_url: "https://github.com/Aidarkhan-hub/lab14-observability/blob/main/runbooks/high-error-rate.md"
 
       # TODO 1
       - alert: HighLatencyP95
@@ -39,4 +39,4 @@ groups:
           severity: ticket
         annotations:
           summary: "p95 latency is {{ $value | humanizeDuration }}"
-          runbook_url: "https://github.com/ВАШ_НИК/lab14-observability/blob/main/runbooks/high-error-rate.md"
+          runbook_url: "https://github.com/Aidarkhan-hub/lab14-observability/blob/main/runbooks/high-error-rate.md"
